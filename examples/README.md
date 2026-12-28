@@ -1,3 +1,3 @@
 # Examples
 
-Representative YAML design specifications, generated RTL, and verification examples demonstrating the complete AI-assisted automation flow.
+Specifications in `specs/`. All eight pass functional simulation; see the main README for how to run them.
